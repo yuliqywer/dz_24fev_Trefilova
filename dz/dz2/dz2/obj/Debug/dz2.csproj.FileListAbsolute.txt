@@ -1,0 +1,10 @@
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\bin\Debug\dz2.exe.config
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\bin\Debug\dz2.exe
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\bin\Debug\dz2.pdb
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.Form1.resources
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.Properties.Resources.resources
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.csproj.GenerateResource.cache
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.exe
+C:\Users\Пользователь\Desktop\дз\dz2\dz2\obj\Debug\dz2.pdb

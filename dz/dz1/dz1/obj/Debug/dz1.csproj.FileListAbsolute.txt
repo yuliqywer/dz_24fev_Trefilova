@@ -1,0 +1,7 @@
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\bin\Debug\dz1.exe.config
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\bin\Debug\dz1.exe
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\bin\Debug\dz1.pdb
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\obj\Debug\dz1.csproj.AssemblyReference.cache
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\obj\Debug\dz1.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\obj\Debug\dz1.exe
+C:\Users\Пользователь\Desktop\дз\dz1\dz1\obj\Debug\dz1.pdb
